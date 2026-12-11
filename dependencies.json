@@ -1,0 +1,11 @@
+{
+  "dependencies": [
+    {
+      "name": "prompt-audience-research",
+      "url": "https://github.com/BermanRoman/prompt-audience-research.git",
+      "revision": "375c633fe7bfab7dda333824ea03a44f30debcb4",
+      "files": ["audience-research.md", "evidence-contract.md", "README.md"],
+      "purpose": "Источник контракта исследования аудитории (совместимый экспорт knowledge-base.md); не runtime и не API."
+    }
+  ]
+}
