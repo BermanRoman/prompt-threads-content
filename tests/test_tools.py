@@ -135,7 +135,7 @@ class Library(unittest.TestCase):
 
     def test_roles_listed_in_workflow_exist(self):
         workflow = (ROOT / "workflow.md").read_text(encoding="utf-8")
-        for role in ("writer", "editor", "target-reader", "scout", "analyst"):
+        for role in ("writer", "editor", "target-reader", "scout", "analyst", "breaker"):
             self.assertIn("roles/{}.md".format(role), workflow)
             self.assertTrue((ROOT / "roles" / (role + ".md")).is_file())
 
